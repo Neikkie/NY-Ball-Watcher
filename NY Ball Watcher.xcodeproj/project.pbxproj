@@ -1,0 +1,445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6D8832122F61140600753F25 /* LocalizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8832112F61140600753F25 /* LocalizationManager.swift */; };
+		6D8832142F61142700753F25 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8832132F61142700753F25 /* SettingsView.swift */; };
+		6D8832162F61168F00753F25 /* AnimatedLotteryBall.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8832152F61168F00753F25 /* AnimatedLotteryBall.swift */; };
+		6D88321E2F61881400753F25 /* NextDrawingHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D88321D2F61881400753F25 /* NextDrawingHelper.swift */; };
+		6D88322C2F61DF9200753F25 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D88322B2F61DF9200753F25 /* OnboardingView.swift */; };
+		6D8832342F6250B100753F25 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8832332F6250B100753F25 /* StatisticsView.swift */; };
+		6D8832362F62512900753F25 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8832352F62512900753F25 /* NotificationManager.swift */; };
+		6D8832382F62518D00753F25 /* AchievementManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8832372F62518D00753F25 /* AchievementManager.swift */; };
+		6D88323A2F6251A500753F25 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8832392F6251A500753F25 /* AchievementsView.swift */; };
+		6D904F272F5CF55A00615BFD /* PowerballDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D904F262F5CF55A00615BFD /* PowerballDrawing.swift */; };
+		6D904F292F5CF56200615BFD /* UserTicket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D904F282F5CF56200615BFD /* UserTicket.swift */; };
+		6D904F2B2F5CF57000615BFD /* PowerballService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D904F2A2F5CF57000615BFD /* PowerballService.swift */; };
+		6D904F2D2F5CF58200615BFD /* TicketManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D904F2C2F5CF58200615BFD /* TicketManager.swift */; };
+		6D904F2F2F5CF59800615BFD /* DrawingRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D904F2E2F5CF59800615BFD /* DrawingRowView.swift */; };
+		6D904F312F5CF5A500615BFD /* AddTicketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D904F302F5CF5A500615BFD /* AddTicketView.swift */; };
+		6DF224902F72258D0033181E /* MegaMillionsDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF2248F2F72258D0033181E /* MegaMillionsDrawing.swift */; };
+		6DF224922F7225960033181E /* MegaMillionsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF224912F7225960033181E /* MegaMillionsService.swift */; };
+		6DF224942F7225B80033181E /* MegaMillionsRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF224932F7225B80033181E /* MegaMillionsRowView.swift */; };
+		6DF224992F72265C0033181E /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 6DF224982F72265C0033181E /* GoogleMobileAds */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6D8832112F61140600753F25 /* LocalizationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationManager.swift; sourceTree = "<group>"; };
+		6D8832132F61142700753F25 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6D8832152F61168F00753F25 /* AnimatedLotteryBall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedLotteryBall.swift; sourceTree = "<group>"; };
+		6D88321D2F61881400753F25 /* NextDrawingHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextDrawingHelper.swift; sourceTree = "<group>"; };
+		6D88322B2F61DF9200753F25 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		6D8832332F6250B100753F25 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		6D8832352F62512900753F25 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		6D8832372F62518D00753F25 /* AchievementManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementManager.swift; sourceTree = "<group>"; };
+		6D8832392F6251A500753F25 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		6D904F182F5CF3C400615BFD /* NY Ball Watcher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NY Ball Watcher.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D904F262F5CF55A00615BFD /* PowerballDrawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerballDrawing.swift; sourceTree = "<group>"; };
+		6D904F282F5CF56200615BFD /* UserTicket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserTicket.swift; sourceTree = "<group>"; };
+		6D904F2A2F5CF57000615BFD /* PowerballService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerballService.swift; sourceTree = "<group>"; };
+		6D904F2C2F5CF58200615BFD /* TicketManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketManager.swift; sourceTree = "<group>"; };
+		6D904F2E2F5CF59800615BFD /* DrawingRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingRowView.swift; sourceTree = "<group>"; };
+		6D904F302F5CF5A500615BFD /* AddTicketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTicketView.swift; sourceTree = "<group>"; };
+		6DF2248F2F72258D0033181E /* MegaMillionsDrawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MegaMillionsDrawing.swift; sourceTree = "<group>"; };
+		6DF224912F7225960033181E /* MegaMillionsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MegaMillionsService.swift; sourceTree = "<group>"; };
+		6DF224932F7225B80033181E /* MegaMillionsRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MegaMillionsRowView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6D904F1A2F5CF3C400615BFD /* NY Ball Watcher */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "NY Ball Watcher";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6D904F152F5CF3C400615BFD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DF224992F72265C0033181E /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6D904F0F2F5CF3C400615BFD = {
+			isa = PBXGroup;
+			children = (
+				6D904F1A2F5CF3C400615BFD /* NY Ball Watcher */,
+				6D904F192F5CF3C400615BFD /* Products */,
+				6D904F262F5CF55A00615BFD /* PowerballDrawing.swift */,
+				6D904F282F5CF56200615BFD /* UserTicket.swift */,
+				6D904F2A2F5CF57000615BFD /* PowerballService.swift */,
+				6D904F2C2F5CF58200615BFD /* TicketManager.swift */,
+				6D904F2E2F5CF59800615BFD /* DrawingRowView.swift */,
+				6D904F302F5CF5A500615BFD /* AddTicketView.swift */,
+				6D8832112F61140600753F25 /* LocalizationManager.swift */,
+				6D8832132F61142700753F25 /* SettingsView.swift */,
+				6D8832152F61168F00753F25 /* AnimatedLotteryBall.swift */,
+				6D88321D2F61881400753F25 /* NextDrawingHelper.swift */,
+				6D88322B2F61DF9200753F25 /* OnboardingView.swift */,
+				6D8832332F6250B100753F25 /* StatisticsView.swift */,
+				6D8832352F62512900753F25 /* NotificationManager.swift */,
+				6D8832372F62518D00753F25 /* AchievementManager.swift */,
+				6D8832392F6251A500753F25 /* AchievementsView.swift */,
+				6DF2248F2F72258D0033181E /* MegaMillionsDrawing.swift */,
+				6DF224912F7225960033181E /* MegaMillionsService.swift */,
+				6DF224932F7225B80033181E /* MegaMillionsRowView.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		6D904F192F5CF3C400615BFD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6D904F182F5CF3C400615BFD /* NY Ball Watcher.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6D904F172F5CF3C400615BFD /* NY Ball Watcher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6D904F232F5CF3C500615BFD /* Build configuration list for PBXNativeTarget "NY Ball Watcher" */;
+			buildPhases = (
+				6D904F142F5CF3C400615BFD /* Sources */,
+				6D904F152F5CF3C400615BFD /* Frameworks */,
+				6D904F162F5CF3C400615BFD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6D904F1A2F5CF3C400615BFD /* NY Ball Watcher */,
+			);
+			name = "NY Ball Watcher";
+			packageProductDependencies = (
+				6DF224982F72265C0033181E /* GoogleMobileAds */,
+			);
+			productName = "NY Powerball";
+			productReference = 6D904F182F5CF3C400615BFD /* NY Ball Watcher.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6D904F102F5CF3C400615BFD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					6D904F172F5CF3C400615BFD = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 6D904F132F5CF3C400615BFD /* Build configuration list for PBXProject "NY Ball Watcher" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6D904F0F2F5CF3C400615BFD;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6DF224972F72265C0033181E /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6D904F192F5CF3C400615BFD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6D904F172F5CF3C400615BFD /* NY Ball Watcher */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6D904F162F5CF3C400615BFD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6D904F142F5CF3C400615BFD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D904F292F5CF56200615BFD /* UserTicket.swift in Sources */,
+				6DF224922F7225960033181E /* MegaMillionsService.swift in Sources */,
+				6D88321E2F61881400753F25 /* NextDrawingHelper.swift in Sources */,
+				6D8832122F61140600753F25 /* LocalizationManager.swift in Sources */,
+				6D8832342F6250B100753F25 /* StatisticsView.swift in Sources */,
+				6D904F2D2F5CF58200615BFD /* TicketManager.swift in Sources */,
+				6D8832142F61142700753F25 /* SettingsView.swift in Sources */,
+				6D8832382F62518D00753F25 /* AchievementManager.swift in Sources */,
+				6D904F2B2F5CF57000615BFD /* PowerballService.swift in Sources */,
+				6D88323A2F6251A500753F25 /* AchievementsView.swift in Sources */,
+				6DF224942F7225B80033181E /* MegaMillionsRowView.swift in Sources */,
+				6D904F272F5CF55A00615BFD /* PowerballDrawing.swift in Sources */,
+				6D904F312F5CF5A500615BFD /* AddTicketView.swift in Sources */,
+				6D8832162F61168F00753F25 /* AnimatedLotteryBall.swift in Sources */,
+				6D8832362F62512900753F25 /* NotificationManager.swift in Sources */,
+				6DF224902F72258D0033181E /* MegaMillionsDrawing.swift in Sources */,
+				6D88322C2F61DF9200753F25 /* OnboardingView.swift in Sources */,
+				6D904F2F2F5CF59800615BFD /* DrawingRowView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6D904F212F5CF3C500615BFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = JBF268KK9R;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6D904F222F5CF3C500615BFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = JBF268KK9R;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6D904F242F5CF3C500615BFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = JBF268KK9R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "NY-Powerball-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "NY Ball Watcher";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Do you allow us to use your infomation to allow ads?";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.chanii.NY-BallWatcher";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6D904F252F5CF3C500615BFD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = JBF268KK9R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "NY-Powerball-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "NY Ball Watcher";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Do you allow us to use your infomation to allow ads?";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.chanii.NY-BallWatcher";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6D904F132F5CF3C400615BFD /* Build configuration list for PBXProject "NY Ball Watcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D904F212F5CF3C500615BFD /* Debug */,
+				6D904F222F5CF3C500615BFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6D904F232F5CF3C500615BFD /* Build configuration list for PBXNativeTarget "NY Ball Watcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D904F242F5CF3C500615BFD /* Debug */,
+				6D904F252F5CF3C500615BFD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6DF224972F72265C0033181E /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6DF224982F72265C0033181E /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6DF224972F72265C0033181E /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6D904F102F5CF3C400615BFD /* Project object */;
+}
